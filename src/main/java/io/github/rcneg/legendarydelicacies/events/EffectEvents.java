@@ -28,28 +28,9 @@ public class EffectEvents {
                 }
             }
         }
-        if(effect instanceof LMDImmunityMobEffect immEffect){
-            for(MobEffect removing : immEffect.getImmuneEffects()){
-                entity.removeEffect(removing);
-                if (entity.hasEffect(removing)) {
-                    entity.getActiveEffectsMap().remove(removing);
-                }
-            }
-        }
         if(entity.hasEffect(EffectRegistry.FLAWLESS.get()) && effect.getCategory() == MobEffectCategory.HARMFUL){
             if(!Config.flawlessBlacklistEffects.contains(effect)){
                 event.setResult(Event.Result.DENY);
-            }
-        }
-        if(effect == EffectRegistry.FLAWLESS.get()){
-            for(MobEffectInstance removingIns : entity.getActiveEffects()){
-                MobEffect removing = removingIns.getEffect();
-                if(removing.getCategory() == MobEffectCategory.HARMFUL && !Config.flawlessBlacklistEffects.contains(removing)){
-                    entity.removeEffect(removing);
-                    if (entity.hasEffect(removing)) {
-                        entity.getActiveEffectsMap().remove(removing);
-                    }
-                }
             }
         }
         if(entity instanceof ResurrectedKnightEntity knight1 && knight1.getTextureVariant() == 3){

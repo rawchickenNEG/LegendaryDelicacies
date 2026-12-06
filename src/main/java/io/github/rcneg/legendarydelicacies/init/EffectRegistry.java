@@ -31,7 +31,7 @@ public class EffectRegistry {
     public static final RegistryObject<MobEffect> DUNE_STRIKE = MOB_EFFECTS.register("dune_strike", () -> new LMDImmunityMobEffect(MobEffectCategory.BENEFICIAL, 0xD9D1A3, List.of(ModEffects.PHARAONS_CURSE.get())));
 
     public static final RegistryObject<MobEffect> LIGHTNING = MOB_EFFECTS.register("thunderstruck", () -> new LMDMobEffect(MobEffectCategory.BENEFICIAL, 0xA6A6A6));
-    public static final RegistryObject<MobEffect> FLAWLESS = MOB_EFFECTS.register("flawless", () -> new LMDMobEffect(MobEffectCategory.BENEFICIAL, 0xE3F6FF));
+    public static final RegistryObject<MobEffect> FLAWLESS = MOB_EFFECTS.register("flawless", () -> new FlawlessEffect(MobEffectCategory.BENEFICIAL, 0xE3F6FF));
     public static final RegistryObject<MobEffect> FLAME_EATER = MOB_EFFECTS.register("flame_eater", () -> new SpecialHealingEffect(MobEffectCategory.BENEFICIAL, 0xFF6A00));
     public static final RegistryObject<MobEffect> OVER_GROWING = MOB_EFFECTS.register("over_growing", () -> new SpecialHealingEffect(MobEffectCategory.BENEFICIAL, 0x6B7F32));
     public static final RegistryObject<MobEffect> FLYING = MOB_EFFECTS.register("flying", () -> new FlyingEffect(MobEffectCategory.BENEFICIAL, 0xE3F6FF));

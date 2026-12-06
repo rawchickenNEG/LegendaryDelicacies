@@ -223,7 +223,7 @@ public class ItemRegistry {
     public static final RegistryObject<Item> DUNE_ROASTED_RABBIT = ITEMS.register("dune_roasted_rabbit", () -> new ConsumableItem(foodBuilder(LMDFoodValues.DUNE_ROASTED_RABBIT), true));
     public static final RegistryObject<Item> DUNE_STUFFED_POTATO = ITEMS.register("dune_stuffed_potato", () -> new ConsumableItem(foodBuilder(LMDFoodValues.DUNE_STUFFED_POTATO), true));
     public static final RegistryObject<Item> DUNE_MEAT_FLATBREAD = ITEMS.register("dune_meat_flatbread", () -> new ConsumableItem(foodBuilder(LMDFoodValues.DUNE_MEAT_FLATBREAD), true));
-    public static final RegistryObject<Item> SANDWICH = ITEMS.register("sandwich", () -> new ConsumableItem(bowlFoodBuilder(LMDFoodValues.SANDWICH), true));
+    public static final RegistryObject<Item> SANDWICH = ITEMS.register("sandwich", () -> new ConsumableItem(foodBuilder(LMDFoodValues.SANDWICH), true));
     public static final RegistryObject<Item> SANDSTORM_CRYSTAL_POPSICLE = ITEMS.register("sandstorm_crystal_popsicle", () -> new ConsumablePopsicleItem(foodBuilder(LMDFoodValues.SANDSTORM_CRYSTAL_POPSICLE)));
     public static final RegistryObject<Item> OASIS_IN_THE_DUST = ITEMS.register("oasis_in_the_dust", () -> new OasisDrinkItem(new Item.Properties().craftRemainder(ModItems.ANCIENT_SANDSTONE_SHARD.get()).stacksTo(16)));
     public static final RegistryObject<Item> BOWL_OF_DESERT_FRIED_RICE = ITEMS.register("bowl_of_desert_fried_rice",() -> new ConsumableItem(bowlFoodBuilder(LMDFoodValues.BOWL_OF_DESERT_FRIED_RICE), true));
